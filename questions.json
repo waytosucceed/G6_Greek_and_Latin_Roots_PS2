@@ -1,0 +1,41 @@
+{
+  "heading": "G6_Greek and Latin roots(Writing)",
+  "topics": [
+    {
+      "heading": "Greek and Latin roots(Writing)",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "Create a sentence using the word “Precision.”",
+          "text_area": "",
+          "answer": ["The engineer checked the measurements with precision to ensure the bridge was safe."]
+        },
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "Create a sentence using the word “Decay.”",
+          "text_area": "",
+          "answer": ["If food is left uncovered for too long, it will decay and become unsafe to eat."]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "Create a sentence using the word “Pursuit.”",
+          "text_area": "",
+          "answer": ["Her pursuit of success motivated her to study hard every day."]
+        },
+        {
+          "questionNo": 5,
+          "type": "long",
+          "question": "<b>Think about a time when you had to finish an important task quickly. This could be completing a school assignment, preparing for a presentation, helping at home before guests arrive, or finishing a group project before a deadline. </b><br>Write a story of about 150 words describing this experience. <br>Include: <ul><li>What task did you have to complete </li><li>Why did it have to be finished quickly </li><li>The challenges you faced </li><li>The steps you took to finish on time </li><li>What you learned from the experience</li></ul>",
+
+          "text_area": "",
+          "answer": [""]
+        }
+
+
+      ]
+    }
+  ]
+}
